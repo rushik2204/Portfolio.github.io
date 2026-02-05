@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rushikesh Kulkarni - Data & AI Science Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Rushikesh Kulkarni</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div id="particles-js"></div>
+            <canvas id="neural-network"></canvas>
+            <div class="floating-elements">
+                <div class="floating-icon" data-icon="🧠"></div>
+                <div class="floating-icon" data-icon="📊"></div>
+                <div class="floating-icon" data-icon="🤖"></div>
+                <div class="floating-icon" data-icon="💡"></div>
+                <div class="floating-icon" data-icon="📈"></div>
+                <div class="floating-icon" data-icon="🔬"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="glitch-container">
+                    <h1 class="hero-title glitch" data-text="Data Science & AI Enthusiast">
+                        <span class="gradient-text typing-text">Data Science</span> & 
+                        <span class="gradient-text">AI Enthusiast</span>
+                    </h1>
+                </div>
+                <p class="hero-subtitle typewriter">Transforming data into insights, building intelligent solutions for tomorrow</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary btn-3d">
+                        <span>View Projects</span>
+                        <div class="btn-particles"></div>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary btn-hologram">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item stat-3d">
+                    <div class="stat-icon">📊</div>
+                    <span class="stat-number" data-target="15">0</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-item stat-3d">
+                    <div class="stat-icon">⚡</div>
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+                <div class="stat-item stat-3d">
+                    <div class="stat-icon">💻</div>
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-label">Hours Coding</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title neon-text">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="btn-close"></span>
+                                <span class="btn-minimize"></span>
+                                <span class="btn-maximize"></span>
+                            </div>
+                            <span class="terminal-title">about_me.py</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="code-line">
+                                <span class="code-comment"># Data Science Enthusiast</span>
+                            </div>
+                            <div class="code-line">
+                                <span class="code-keyword">class</span> <span class="code-class">DataScientist</span>:
+                            </div>
+                            <div class="code-line code-indent">
+                                <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):
+                            </div>
+                            <div class="code-line code-indent-2">
+                                self.name = <span class="code-string">"Rushikesh Kulkarni"</span>
+                            </div>
+                            <div class="code-line code-indent-2">
+                                self.skills = [<span class="code-string">"Python"</span>, <span class="code-string">"ML"</span>, <span class="code-string">"AI"</span>]
+                            </div>
+                            <div class="code-line code-indent-2">
+                                self.passion = <span class="code-string">"Data-driven insights"</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-details">
+                        <div class="detail-item glass-card">
+                            <div class="detail-icon">🎓</div>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Bachelor's in Artificial Intelligence and Data Science from D. Y. Patil College of Engineering</p>
+                            </div>
+                        </div>
+                        <div class="detail-item glass-card">
+                            <div class="detail-icon">💻</div>
+                            <div>
+                                <h4>Focus Areas</h4>
+                                <p>Machine Learning, Deep Learning, Data Analysis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="holographic-card">
+                        <div class="skill-chart">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                        <div class="data-stream">
+                            <div class="stream-line"></div>
+                            <div class="stream-line"></div>
+                            <div class="stream-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+   <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title cyber-text">Technical Arsenal</h2>
+            <div class="skills-grid">
+                <div class="skill-category cyber-card">
+                    <div class="card-header">
+                        <div class="card-icon">🐍</div>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="90%"></div>
+                                </div>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">R</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="75%"></div>
+                                </div>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="85%"></div>
+                                </div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category cyber-card">
+                    <div class="card-header">
+                        <div class="card-icon">🤖</div>
+                        <h3>Machine Learning</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Scikit-learn</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="80%"></div>
+                                </div>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TensorFlow</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="70%"></div>
+                                </div>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PyTorch</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="65%"></div>
+                                </div>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category cyber-card">
+                    <div class="card-header">
+                        <div class="card-icon">📊</div>
+                        <h3>Data Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Pandas</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="85%"></div>
+                                </div>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Tableau</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="75%"></div>
+                                </div>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Power BI</span>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar">
+                                    <div class="skill-progress neon-bar" data-width="70%"></div>
+                                </div>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tech-orbit">
+                <div class="orbit-center">AI</div>
+                <div class="orbit-item" style="--i: 0">Python</div>
+                <div class="orbit-item" style="--i: 1">ML</div>
+                <div class="orbit-item" style="--i: 2">Data</div>
+                <div class="orbit-item" style="--i: 3">Analytics</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Customer Churn Prediction</h3>
+                        <p>Built a machine learning model to predict customer churn using ensemble methods, achieving 92% accuracy.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sentiment Analysis Dashboard</h3>
+                        <p>Created an interactive dashboard for real-time sentiment analysis of social media data using NLP techniques.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">NLTK</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sales Forecasting Model</h3>
+                        <p>Developed time series forecasting model for retail sales prediction with seasonal decomposition.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">R</span>
+                            <span class="tech-tag">ARIMA</span>
+                            <span class="tech-tag">ggplot2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Image Classification CNN</h3>
+                        <p>Built a convolutional neural network for image classification with data augmentation techniques.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Keras</span>
+                            <span class="tech-tag">OpenCV</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>rushikeshkul2204@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>https://www.linkedin.com/in/rushikesh-kulkarni-27344b336/</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>https://github.com/rushik2204</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rushikesh Kulkarni. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
